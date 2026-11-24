@@ -1,0 +1,57 @@
+module.exports = {
+  "auth.missingToken": "Non autorisé, token manquant",
+  "auth.invalidToken": "Token invalide, veuillez vous reconnecter",
+  "auth.expiredToken": "Votre session a expiré, veuillez vous reconnecter",
+  "auth.emailAlreadyUsed": "Cet email est déjà utilisé",
+  "auth.invalidCredentials": "Email ou mot de passe incorrect",
+  "auth.userNotFound": "Utilisateur non trouvé",
+  "auth.forbidden": "Action non autorisée",
+  "trip.notFound": "Trajet non trouvé",
+  "trip.unavailable": "Trajet indisponible",
+  "trip.cancelled": "Trajet annulé",
+  "trip.invalidDate": "Date invalide",
+  "trip.alreadyCompleted": "Ce trajet est déjà marqué comme terminé",
+  "trip.cannotComplete":
+    "Un trajet annulé ne peut pas être marqué comme terminé",
+  "booking.notFound": "Réservation non trouvée",
+  "booking.notEnoughSeats": "Pas assez de places disponibles",
+  "booking.ownTrip": "Vous ne pouvez pas réserver votre propre trajet",
+  "booking.alreadyBooked": "Vous avez déjà réservé ce trajet",
+  "booking.cancelled": "Réservation annulée",
+  "booking.cannotConfirm": "Cette réservation ne peut plus être confirmée",
+  "booking.rejected": "Demande de réservation refusée",
+  "booking.cannotReject": "Seule une demande en attente peut être refusée",
+  "booking.alreadyRejected":
+    "Le conducteur a refusé votre demande pour ce trajet",
+  "review.tripNotCompleted":
+    "Vous ne pouvez laisser un avis qu'une fois le trajet terminé",
+  "review.notParticipant": "Vous n'avez pas participé à ce trajet",
+  "review.invalidTarget": "Cette personne n'a pas participé à ce trajet",
+  "review.alreadyReviewed":
+    "Vous avez déjà laissé un avis pour cette personne sur ce trajet",
+  "validation.invalidData": "Données invalides",
+  "validation.invalidId": "Identifiant invalide : {{value}}",
+  "validation.duplicateField":
+    'La valeur "{{value}}" existe déjà pour le champ "{{field}}"',
+  "validation.invalidTripId": "Identifiant de trajet invalide",
+  "validation.invalidBookingId": "Identifiant de réservation invalide",
+  "validation.invalidUserId": "Identifiant d'utilisateur invalide",
+  "validation.nameRequired": "Le nom est requis",
+  "validation.invalidEmail": "Email invalide",
+  "validation.passwordMinLength":
+    "Le mot de passe doit contenir au moins 6 caractères",
+  "validation.passwordRequired": "Mot de passe requis",
+  "validation.departureCityRequired": "Ville de départ requise",
+  "validation.arrivalCityRequired": "Ville d'arrivée requise",
+  "validation.invalidDateTime": "Date et heure invalides",
+  "validation.minSeats": "Le nombre de places doit être au moins 1",
+  "validation.minSeatsBooked":
+    "Le nombre de places réservées doit être au moins 1",
+  "validation.negativePrice": "Le prix ne peut pas être négatif",
+  "validation.ratingRange": "La note doit être entre 1 et 5",
+  "validation.invalidSort": "Option de tri non prise en charge",
+  "validation.invalidPage": "Le numéro de page doit être supérieur ou égal à 1",
+  "validation.invalidLimit":
+    "La taille de page doit être comprise entre 1 et 50",
+  "server.internalError": "Une erreur interne est survenue",
+};
